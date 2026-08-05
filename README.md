@@ -204,6 +204,9 @@ If you find this work useful, please cite our paper:
   keywords={Floods;Signal detection;Synthetic aperture radar;Modeling;Frequency-domain analysis;Remote sensing;Specific absorption rate;Pixel;Dies;Frequency;Flood detection;frequency-domain attention;irregular-boundary floods;lightweight network;remote sensing (RS);synthetic aperture radar (SAR)},
   doi={10.1109/JSTARS.2026.3718240}
 }
+---
+
+
 ## 6. Acknowledgement
 
 This repository is built with reference to the following open-source projects:
