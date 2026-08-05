@@ -188,26 +188,10 @@ CFB-Net/
 ```
 
 ---
-## 5. Citation
-
-If you find this work useful, please cite our paper:
-
-```bibtex
-@ARTICLE{11627405,
-  author={Yang, Xingye and Wei, Tianyu and Gao, Lyuzhou and Liu, Wenchao and Wang, Jue and Chen, Liang},
-  journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
-  title={Cross-Level Frequency-Domain Boundary-Aware Lightweight Network for SAR Flood Detection},
-  year={2026},
-  volume={},
-  number={},
-  pages={1-16},
-  keywords={Floods;Signal detection;Synthetic aperture radar;Modeling;Frequency-domain analysis;Remote sensing;Specific absorption rate;Pixel;Dies;Frequency;Flood detection;frequency-domain attention;irregular-boundary floods;lightweight network;remote sensing (RS);synthetic aperture radar (SAR)},
-  doi={10.1109/JSTARS.2026.3718240}
-}
----
 
 
-## 6. Acknowledgement
+
+## 5. Acknowledgement
 
 This repository is built with reference to the following open-source projects:
 
@@ -232,5 +216,21 @@ This repository is built with reference to the following open-source projects:
 All code is provided for academic use only.
 
 ---
+## 6. Citation
 
+If you find this work useful, please cite our paper:
+
+```bibtex
+@ARTICLE{11627405,
+  author={Yang, Xingye and Wei, Tianyu and Gao, Lyuzhou and Liu, Wenchao and Wang, Jue and Chen, Liang},
+  journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+  title={Cross-Level Frequency-Domain Boundary-Aware Lightweight Network for SAR Flood Detection},
+  year={2026},
+  volume={},
+  number={},
+  pages={1-16},
+  keywords={Floods;Signal detection;Synthetic aperture radar;Modeling;Frequency-domain analysis;Remote sensing;Specific absorption rate;Pixel;Dies;Frequency;Flood detection;frequency-domain attention;irregular-boundary floods;lightweight network;remote sensing (RS);synthetic aperture radar (SAR)},
+  doi={10.1109/JSTARS.2026.3718240}
+}
+---
 
